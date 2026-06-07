@@ -2,7 +2,7 @@
 
 > **Responsible AI · NLP Constraint Parsing · OR-Tools + LLM Hybrid · Fairness Auditing · XAI**
 
-[![CI/CD](https://github.com/YOUR_USERNAME/workforce-scheduler/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/workforce-scheduler/actions)
+[![CI/CD](https://github.com/aishahasim/workforce-scheduler/actions/workflows/ci.yml/badge.svg)](https://github.com/aishahasim/workforce-scheduler/actions)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111-009688.svg)](https://fastapi.tiangolo.com)
 [![OR-Tools](https://img.shields.io/badge/OR--Tools-9.10-orange.svg)](https://developers.google.com/optimization)
@@ -53,7 +53,7 @@ An end-to-end workforce scheduling system built as a **Responsible AI portfolio 
 ### 1. Clone and configure
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/workforce-scheduler.git
+git clone https://github.com/aishahasim/workforce-scheduler.git
 cd workforce-scheduler
 cp .env.example .env
 # Edit .env — set ANTHROPIC_API_KEY
